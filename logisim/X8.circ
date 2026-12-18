@@ -187,4 +187,61 @@
     <wire from="(350,260)" to="(430,260)"/>
     <wire from="(360,190)" to="(430,190)"/>
   </circuit>
+  <circuit name="FullAdder">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="FullAdder"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(120,110)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(120,150)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(120,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Cin"/>
+    </comp>
+    <comp lib="0" loc="(600,150)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="SUM"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(750,350)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="COUT"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(330,130)" name="XOR Gate"/>
+    <comp lib="1" loc="(480,410)" name="AND Gate"/>
+    <comp lib="1" loc="(500,270)" name="AND Gate"/>
+    <comp lib="1" loc="(510,150)" name="XOR Gate"/>
+    <comp lib="1" loc="(650,350)" name="OR Gate"/>
+    <wire from="(120,110)" to="(180,110)"/>
+    <wire from="(120,150)" to="(140,150)"/>
+    <wire from="(120,290)" to="(350,290)"/>
+    <wire from="(140,150)" to="(140,430)"/>
+    <wire from="(140,150)" to="(270,150)"/>
+    <wire from="(140,430)" to="(430,430)"/>
+    <wire from="(180,110)" to="(180,390)"/>
+    <wire from="(180,110)" to="(270,110)"/>
+    <wire from="(180,390)" to="(430,390)"/>
+    <wire from="(330,130)" to="(380,130)"/>
+    <wire from="(350,170)" to="(350,290)"/>
+    <wire from="(350,170)" to="(450,170)"/>
+    <wire from="(350,290)" to="(450,290)"/>
+    <wire from="(380,130)" to="(380,250)"/>
+    <wire from="(380,130)" to="(450,130)"/>
+    <wire from="(380,250)" to="(450,250)"/>
+    <wire from="(480,410)" to="(600,410)"/>
+    <wire from="(500,270)" to="(500,330)"/>
+    <wire from="(500,330)" to="(600,330)"/>
+    <wire from="(510,150)" to="(600,150)"/>
+    <wire from="(600,370)" to="(600,410)"/>
+    <wire from="(650,350)" to="(750,350)"/>
+  </circuit>
 </project>
