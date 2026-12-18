@@ -63,7 +63,10 @@
       <circ-anchor facing="east" x="50" y="60"/>
       <circ-port dir="in" pin="560,380" x="50" y="60"/>
       <circ-port dir="in" pin="560,420" x="50" y="80"/>
+      <circ-port dir="in" pin="560,480" x="50" y="90"/>
+      <circ-port dir="in" pin="560,520" x="50" y="100"/>
       <circ-port dir="out" pin="740,400" x="50" y="70"/>
+      <circ-port dir="out" pin="740,500" x="50" y="110"/>
     </appear>
     <comp lib="0" loc="(560,380)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -73,15 +76,33 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="B"/>
     </comp>
+    <comp lib="0" loc="(560,480)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="OR_A"/>
+    </comp>
+    <comp lib="0" loc="(560,520)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="OR_B"/>
+    </comp>
     <comp lib="0" loc="(740,400)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
       <a name="label" val="Result"/>
       <a name="type" val="output"/>
     </comp>
+    <comp lib="0" loc="(740,500)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="OR_Result"/>
+      <a name="type" val="output"/>
+    </comp>
     <comp lib="1" loc="(670,400)" name="AND Gate"/>
+    <comp lib="1" loc="(670,500)" name="OR Gate"/>
     <wire from="(560,380)" to="(620,380)"/>
     <wire from="(560,420)" to="(620,420)"/>
+    <wire from="(560,480)" to="(620,480)"/>
+    <wire from="(560,520)" to="(620,520)"/>
     <wire from="(670,400)" to="(740,400)"/>
+    <wire from="(670,500)" to="(740,500)"/>
   </circuit>
 </project>
