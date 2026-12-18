@@ -66,9 +66,12 @@
       <circ-port dir="in" pin="560,480" x="50" y="90"/>
       <circ-port dir="in" pin="560,520" x="50" y="100"/>
       <circ-port dir="in" pin="560,590" x="50" y="120"/>
+      <circ-port dir="in" pin="560,650" x="50" y="140"/>
+      <circ-port dir="in" pin="560,690" x="50" y="150"/>
       <circ-port dir="out" pin="740,400" x="50" y="70"/>
       <circ-port dir="out" pin="740,500" x="50" y="110"/>
       <circ-port dir="out" pin="740,590" x="50" y="130"/>
+      <circ-port dir="out" pin="740,670" x="50" y="160"/>
     </appear>
     <comp lib="0" loc="(560,380)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -90,6 +93,14 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="NOT_A"/>
     </comp>
+    <comp lib="0" loc="(560,650)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="XOR_A"/>
+    </comp>
+    <comp lib="0" loc="(560,690)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="XOR_B"/>
+    </comp>
     <comp lib="0" loc="(740,400)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
@@ -108,16 +119,26 @@
       <a name="label" val="NOT_Result"/>
       <a name="type" val="output"/>
     </comp>
+    <comp lib="0" loc="(740,670)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="XOR_Result"/>
+      <a name="type" val="output"/>
+    </comp>
     <comp lib="1" loc="(650,590)" name="NOT Gate"/>
     <comp lib="1" loc="(670,400)" name="AND Gate"/>
     <comp lib="1" loc="(670,500)" name="OR Gate"/>
+    <comp lib="1" loc="(680,670)" name="XOR Gate"/>
     <wire from="(560,380)" to="(620,380)"/>
     <wire from="(560,420)" to="(620,420)"/>
     <wire from="(560,480)" to="(620,480)"/>
     <wire from="(560,520)" to="(620,520)"/>
     <wire from="(560,590)" to="(620,590)"/>
+    <wire from="(560,650)" to="(620,650)"/>
+    <wire from="(560,690)" to="(620,690)"/>
     <wire from="(650,590)" to="(740,590)"/>
     <wire from="(670,400)" to="(740,400)"/>
     <wire from="(670,500)" to="(740,500)"/>
+    <wire from="(680,670)" to="(740,670)"/>
   </circuit>
 </project>
