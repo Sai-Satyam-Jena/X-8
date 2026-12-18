@@ -141,4 +141,50 @@
     <wire from="(670,500)" to="(740,500)"/>
     <wire from="(680,670)" to="(740,670)"/>
   </circuit>
+  <circuit name="HalfAdder">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="HalfAdder"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="40" stroke="#000000" width="220" x="50" y="50"/>
+      <circ-anchor facing="east" x="270" y="60"/>
+      <circ-port dir="in" pin="240,170" x="50" y="60"/>
+      <circ-port dir="in" pin="240,210" x="50" y="70"/>
+      <circ-port dir="out" pin="430,190" x="270" y="60"/>
+      <circ-port dir="out" pin="430,260" x="50" y="80"/>
+    </appear>
+    <comp lib="0" loc="(240,170)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(240,210)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(430,190)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="SUM"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(430,260)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="CARRY"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(350,260)" name="AND Gate"/>
+    <comp lib="1" loc="(360,190)" name="XOR Gate"/>
+    <wire from="(240,170)" to="(270,170)"/>
+    <wire from="(240,210)" to="(250,210)"/>
+    <wire from="(250,210)" to="(250,280)"/>
+    <wire from="(250,210)" to="(300,210)"/>
+    <wire from="(250,280)" to="(300,280)"/>
+    <wire from="(270,170)" to="(270,240)"/>
+    <wire from="(270,170)" to="(300,170)"/>
+    <wire from="(270,240)" to="(300,240)"/>
+    <wire from="(350,260)" to="(430,260)"/>
+    <wire from="(360,190)" to="(430,190)"/>
+  </circuit>
 </project>
