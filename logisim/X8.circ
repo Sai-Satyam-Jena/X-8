@@ -191,6 +191,7 @@
     <a name="appearance" val="logisim_evolution"/>
     <a name="circuit" val="FullAdder"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="clabelup" val="west"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(120,110)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -243,5 +244,185 @@
     <wire from="(510,150)" to="(600,150)"/>
     <wire from="(600,370)" to="(600,410)"/>
     <wire from="(650,350)" to="(750,350)"/>
+  </circuit>
+  <circuit name="Adder8">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="Adder8"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="40" stroke="#000000" width="220" x="50" y="50"/>
+      <circ-anchor facing="east" x="270" y="60"/>
+      <circ-port dir="in" pin="120,200" x="50" y="60"/>
+      <circ-port dir="in" pin="120,790" x="50" y="70"/>
+      <circ-port dir="out" pin="1170,540" x="270" y="60"/>
+      <circ-port dir="out" pin="820,1080" x="50" y="80"/>
+    </appear>
+    <comp lib="0" loc="(1170,540)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="SUM"/>
+      <a name="type" val="output"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(120,200)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="A"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(120,790)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="B"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(220,250)" name="Splitter">
+      <a name="fanout" val="8"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp lib="0" loc="(220,800)" name="Splitter">
+      <a name="fanout" val="8"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp lib="0" loc="(590,40)" name="Constant">
+      <a name="facing" val="west"/>
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(820,1080)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="CARRY"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(960,540)" name="Splitter">
+      <a name="facing" val="west"/>
+      <a name="fanout" val="8"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp loc="(790,110)" name="FullAdder"/>
+    <comp loc="(790,230)" name="FullAdder"/>
+    <comp loc="(790,350)" name="FullAdder"/>
+    <comp loc="(790,470)" name="FullAdder"/>
+    <comp loc="(790,590)" name="FullAdder"/>
+    <comp loc="(790,710)" name="FullAdder"/>
+    <comp loc="(790,830)" name="FullAdder"/>
+    <comp loc="(790,950)" name="FullAdder"/>
+    <wire from="(-10,120)" to="(-10,140)"/>
+    <wire from="(120,200)" to="(210,200)"/>
+    <wire from="(120,790)" to="(210,790)"/>
+    <wire from="(210,200)" to="(210,250)"/>
+    <wire from="(210,250)" to="(220,250)"/>
+    <wire from="(210,790)" to="(210,800)"/>
+    <wire from="(210,800)" to="(220,800)"/>
+    <wire from="(240,170)" to="(560,170)"/>
+    <wire from="(240,180)" to="(570,180)"/>
+    <wire from="(240,190)" to="(550,190)"/>
+    <wire from="(240,200)" to="(540,200)"/>
+    <wire from="(240,210)" to="(530,210)"/>
+    <wire from="(240,220)" to="(520,220)"/>
+    <wire from="(240,230)" to="(510,230)"/>
+    <wire from="(240,240)" to="(500,240)"/>
+    <wire from="(240,720)" to="(430,720)"/>
+    <wire from="(240,730)" to="(440,730)"/>
+    <wire from="(240,740)" to="(460,740)"/>
+    <wire from="(240,750)" to="(470,750)"/>
+    <wire from="(240,760)" to="(480,760)"/>
+    <wire from="(240,770)" to="(490,770)"/>
+    <wire from="(240,780)" to="(560,780)"/>
+    <wire from="(240,790)" to="(490,790)"/>
+    <wire from="(430,130)" to="(430,720)"/>
+    <wire from="(430,130)" to="(570,130)"/>
+    <wire from="(440,250)" to="(440,730)"/>
+    <wire from="(440,250)" to="(570,250)"/>
+    <wire from="(460,370)" to="(460,740)"/>
+    <wire from="(460,370)" to="(570,370)"/>
+    <wire from="(470,490)" to="(470,750)"/>
+    <wire from="(470,490)" to="(570,490)"/>
+    <wire from="(480,610)" to="(480,760)"/>
+    <wire from="(480,610)" to="(570,610)"/>
+    <wire from="(490,730)" to="(490,770)"/>
+    <wire from="(490,730)" to="(570,730)"/>
+    <wire from="(490,790)" to="(490,970)"/>
+    <wire from="(490,970)" to="(570,970)"/>
+    <wire from="(500,240)" to="(500,950)"/>
+    <wire from="(500,950)" to="(570,950)"/>
+    <wire from="(510,230)" to="(510,830)"/>
+    <wire from="(510,830)" to="(570,830)"/>
+    <wire from="(520,220)" to="(520,710)"/>
+    <wire from="(520,710)" to="(570,710)"/>
+    <wire from="(530,210)" to="(530,590)"/>
+    <wire from="(530,590)" to="(570,590)"/>
+    <wire from="(540,200)" to="(540,470)"/>
+    <wire from="(540,470)" to="(570,470)"/>
+    <wire from="(550,150)" to="(570,150)"/>
+    <wire from="(550,190)" to="(550,350)"/>
+    <wire from="(550,350)" to="(570,350)"/>
+    <wire from="(550,40)" to="(550,150)"/>
+    <wire from="(550,40)" to="(590,40)"/>
+    <wire from="(550,440)" to="(550,510)"/>
+    <wire from="(550,440)" to="(810,440)"/>
+    <wire from="(550,510)" to="(570,510)"/>
+    <wire from="(550,560)" to="(550,630)"/>
+    <wire from="(550,560)" to="(810,560)"/>
+    <wire from="(550,630)" to="(570,630)"/>
+    <wire from="(550,680)" to="(550,750)"/>
+    <wire from="(550,680)" to="(810,680)"/>
+    <wire from="(550,750)" to="(570,750)"/>
+    <wire from="(550,800)" to="(550,870)"/>
+    <wire from="(550,800)" to="(810,800)"/>
+    <wire from="(550,870)" to="(570,870)"/>
+    <wire from="(550,920)" to="(550,990)"/>
+    <wire from="(550,920)" to="(810,920)"/>
+    <wire from="(550,990)" to="(570,990)"/>
+    <wire from="(560,110)" to="(560,170)"/>
+    <wire from="(560,110)" to="(570,110)"/>
+    <wire from="(560,200)" to="(560,270)"/>
+    <wire from="(560,200)" to="(810,200)"/>
+    <wire from="(560,270)" to="(570,270)"/>
+    <wire from="(560,320)" to="(560,390)"/>
+    <wire from="(560,320)" to="(810,320)"/>
+    <wire from="(560,390)" to="(570,390)"/>
+    <wire from="(560,780)" to="(560,850)"/>
+    <wire from="(560,850)" to="(570,850)"/>
+    <wire from="(570,180)" to="(570,230)"/>
+    <wire from="(790,110)" to="(920,110)"/>
+    <wire from="(790,130)" to="(810,130)"/>
+    <wire from="(790,230)" to="(910,230)"/>
+    <wire from="(790,250)" to="(810,250)"/>
+    <wire from="(790,350)" to="(900,350)"/>
+    <wire from="(790,370)" to="(810,370)"/>
+    <wire from="(790,470)" to="(890,470)"/>
+    <wire from="(790,490)" to="(810,490)"/>
+    <wire from="(790,590)" to="(940,590)"/>
+    <wire from="(790,610)" to="(810,610)"/>
+    <wire from="(790,710)" to="(850,710)"/>
+    <wire from="(790,730)" to="(810,730)"/>
+    <wire from="(790,830)" to="(860,830)"/>
+    <wire from="(790,850)" to="(810,850)"/>
+    <wire from="(790,950)" to="(870,950)"/>
+    <wire from="(790,970)" to="(800,970)"/>
+    <wire from="(800,1080)" to="(820,1080)"/>
+    <wire from="(800,970)" to="(800,1080)"/>
+    <wire from="(810,130)" to="(810,200)"/>
+    <wire from="(810,250)" to="(810,320)"/>
+    <wire from="(810,370)" to="(810,440)"/>
+    <wire from="(810,490)" to="(810,560)"/>
+    <wire from="(810,610)" to="(810,680)"/>
+    <wire from="(810,730)" to="(810,800)"/>
+    <wire from="(810,850)" to="(810,920)"/>
+    <wire from="(850,600)" to="(850,710)"/>
+    <wire from="(850,600)" to="(940,600)"/>
+    <wire from="(860,610)" to="(860,830)"/>
+    <wire from="(860,610)" to="(940,610)"/>
+    <wire from="(870,620)" to="(870,950)"/>
+    <wire from="(870,620)" to="(940,620)"/>
+    <wire from="(890,470)" to="(890,580)"/>
+    <wire from="(890,580)" to="(940,580)"/>
+    <wire from="(900,350)" to="(900,570)"/>
+    <wire from="(900,570)" to="(940,570)"/>
+    <wire from="(910,230)" to="(910,560)"/>
+    <wire from="(910,560)" to="(940,560)"/>
+    <wire from="(920,110)" to="(920,550)"/>
+    <wire from="(920,550)" to="(940,550)"/>
+    <wire from="(960,540)" to="(1170,540)"/>
   </circuit>
 </project>
