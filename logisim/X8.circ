@@ -468,27 +468,74 @@
       <a name="label" val="CARRY"/>
       <a name="type" val="output"/>
     </comp>
+    <comp lib="1" loc="(350,550)" name="NOT Gate">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(370,330)" name="AND Gate">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(370,410)" name="OR Gate">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(370,490)" name="XOR Gate">
+      <a name="width" val="8"/>
+    </comp>
     <comp lib="2" loc="(560,180)" name="Multiplexer">
       <a name="select" val="3"/>
       <a name="width" val="8"/>
     </comp>
     <comp loc="(450,170)" name="Adder8"/>
-    <wire from="(140,140)" to="(210,140)"/>
-    <wire from="(140,240)" to="(220,240)"/>
+    <wire from="(140,140)" to="(170,140)"/>
+    <wire from="(140,240)" to="(150,240)"/>
+    <wire from="(150,240)" to="(150,430)"/>
+    <wire from="(150,240)" to="(160,240)"/>
+    <wire from="(150,430)" to="(320,430)"/>
+    <wire from="(160,240)" to="(160,350)"/>
+    <wire from="(160,240)" to="(200,240)"/>
+    <wire from="(160,350)" to="(320,350)"/>
+    <wire from="(170,140)" to="(170,310)"/>
+    <wire from="(170,140)" to="(180,140)"/>
+    <wire from="(170,310)" to="(320,310)"/>
+    <wire from="(180,140)" to="(180,470)"/>
+    <wire from="(180,140)" to="(190,140)"/>
+    <wire from="(180,470)" to="(310,470)"/>
+    <wire from="(190,140)" to="(190,390)"/>
+    <wire from="(190,140)" to="(200,140)"/>
+    <wire from="(190,390)" to="(320,390)"/>
+    <wire from="(200,140)" to="(200,190)"/>
+    <wire from="(200,140)" to="(210,140)"/>
+    <wire from="(200,190)" to="(210,190)"/>
+    <wire from="(200,240)" to="(200,510)"/>
+    <wire from="(200,240)" to="(220,240)"/>
+    <wire from="(200,510)" to="(310,510)"/>
     <wire from="(210,140)" to="(210,170)"/>
     <wire from="(210,170)" to="(230,170)"/>
+    <wire from="(210,190)" to="(210,550)"/>
+    <wire from="(210,550)" to="(320,550)"/>
     <wire from="(220,190)" to="(220,240)"/>
     <wire from="(220,190)" to="(230,190)"/>
-    <wire from="(450,170)" to="(500,170)"/>
+    <wire from="(350,550)" to="(470,550)"/>
+    <wire from="(370,330)" to="(510,330)"/>
+    <wire from="(370,410)" to="(490,410)"/>
+    <wire from="(370,490)" to="(480,490)"/>
+    <wire from="(450,140)" to="(450,170)"/>
+    <wire from="(450,140)" to="(520,140)"/>
     <wire from="(450,190)" to="(460,190)"/>
-    <wire from="(460,190)" to="(460,230)"/>
-    <wire from="(460,230)" to="(640,230)"/>
-    <wire from="(500,140)" to="(500,170)"/>
-    <wire from="(500,140)" to="(520,140)"/>
+    <wire from="(460,190)" to="(460,390)"/>
+    <wire from="(460,390)" to="(640,390)"/>
+    <wire from="(470,180)" to="(470,550)"/>
+    <wire from="(470,180)" to="(520,180)"/>
+    <wire from="(480,170)" to="(480,490)"/>
+    <wire from="(480,170)" to="(520,170)"/>
+    <wire from="(490,160)" to="(490,410)"/>
+    <wire from="(490,160)" to="(520,160)"/>
+    <wire from="(510,150)" to="(510,330)"/>
+    <wire from="(510,150)" to="(520,150)"/>
     <wire from="(540,220)" to="(540,360)"/>
     <wire from="(540,360)" to="(550,360)"/>
     <wire from="(560,180)" to="(630,180)"/>
     <wire from="(630,140)" to="(630,180)"/>
     <wire from="(630,140)" to="(640,140)"/>
+    <wire from="(640,230)" to="(640,390)"/>
   </circuit>
 </project>
