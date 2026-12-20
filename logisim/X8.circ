@@ -484,7 +484,7 @@
       <a name="select" val="3"/>
       <a name="width" val="8"/>
     </comp>
-    <comp loc="(450,170)" name="Adder8"/>
+    <comp loc="(460,170)" name="Adder8"/>
     <wire from="(140,140)" to="(170,140)"/>
     <wire from="(140,240)" to="(150,240)"/>
     <wire from="(150,240)" to="(150,430)"/>
@@ -509,18 +509,17 @@
     <wire from="(200,240)" to="(220,240)"/>
     <wire from="(200,510)" to="(310,510)"/>
     <wire from="(210,140)" to="(210,170)"/>
-    <wire from="(210,170)" to="(230,170)"/>
+    <wire from="(210,170)" to="(240,170)"/>
     <wire from="(210,190)" to="(210,550)"/>
     <wire from="(210,550)" to="(320,550)"/>
     <wire from="(220,190)" to="(220,240)"/>
-    <wire from="(220,190)" to="(230,190)"/>
+    <wire from="(220,190)" to="(240,190)"/>
     <wire from="(350,550)" to="(470,550)"/>
     <wire from="(370,330)" to="(510,330)"/>
     <wire from="(370,410)" to="(490,410)"/>
     <wire from="(370,490)" to="(480,490)"/>
-    <wire from="(450,140)" to="(450,170)"/>
-    <wire from="(450,140)" to="(520,140)"/>
-    <wire from="(450,190)" to="(460,190)"/>
+    <wire from="(460,140)" to="(460,170)"/>
+    <wire from="(460,140)" to="(520,140)"/>
     <wire from="(460,190)" to="(460,390)"/>
     <wire from="(460,390)" to="(640,390)"/>
     <wire from="(470,180)" to="(470,550)"/>
@@ -537,5 +536,44 @@
     <wire from="(630,140)" to="(630,180)"/>
     <wire from="(630,140)" to="(640,140)"/>
     <wire from="(640,230)" to="(640,390)"/>
+  </circuit>
+  <circuit name="Register8">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="Register8"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="clabelup" val="north"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(310,380)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="WE"/>
+    </comp>
+    <comp lib="0" loc="(310,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(390,350)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="D"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(760,350)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="5" loc="(540,320)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="labelloc" val="west"/>
+    </comp>
+    <wire from="(310,380)" to="(530,380)"/>
+    <wire from="(310,420)" to="(530,420)"/>
+    <wire from="(390,350)" to="(540,350)"/>
+    <wire from="(530,370)" to="(530,380)"/>
+    <wire from="(530,370)" to="(540,370)"/>
+    <wire from="(530,390)" to="(530,420)"/>
+    <wire from="(530,390)" to="(540,390)"/>
+    <wire from="(600,350)" to="(760,350)"/>
   </circuit>
 </project>
