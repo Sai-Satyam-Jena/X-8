@@ -576,4 +576,10 @@
     <wire from="(530,390)" to="(540,390)"/>
     <wire from="(600,350)" to="(760,350)"/>
   </circuit>
+  <circuit name="RegisterBank">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="RegisterBank"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+  </circuit>
 </project>
