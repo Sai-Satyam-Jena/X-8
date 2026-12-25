@@ -699,4 +699,56 @@
     <wire from="(620,500)" to="(770,500)"/>
     <wire from="(620,620)" to="(770,620)"/>
   </circuit>
+  <circuit name="RAM8">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="RAM8"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(230,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="ADDRESS"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(230,390)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="DATA_IN"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(230,470)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="WRITE_EN"/>
+    </comp>
+    <comp lib="0" loc="(230,530)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(230,580)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="READ_EN"/>
+    </comp>
+    <comp lib="0" loc="(900,390)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="DATA_OUT"/>
+      <a name="type" val="output"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="5" loc="(470,300)" name="RAM">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(230,290)" to="(460,290)"/>
+    <wire from="(230,390)" to="(470,390)"/>
+    <wire from="(230,470)" to="(430,470)"/>
+    <wire from="(230,530)" to="(450,530)"/>
+    <wire from="(230,580)" to="(440,580)"/>
+    <wire from="(430,350)" to="(430,470)"/>
+    <wire from="(430,350)" to="(470,350)"/>
+    <wire from="(440,360)" to="(440,580)"/>
+    <wire from="(440,360)" to="(470,360)"/>
+    <wire from="(450,370)" to="(450,530)"/>
+    <wire from="(450,370)" to="(470,370)"/>
+    <wire from="(460,290)" to="(460,310)"/>
+    <wire from="(460,310)" to="(470,310)"/>
+    <wire from="(710,390)" to="(900,390)"/>
+  </circuit>
 </project>
