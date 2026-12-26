@@ -2,7 +2,7 @@
 
 ## Technical Reference Document
 
-**Document Version:** 0.1 
+**Document Version:** 1.0
 **Project:** X8 — Custom 8-Bit Home Computer  
 **Document Status:** Active — Under Continuous Development  
 **Last Updated:** 26 December 2026
@@ -555,7 +555,7 @@ This document is the technical specification reference for X8.
 It will be updated as hardware components are designed, implemented, tested, and integrated.
 
 **Document:** X8 Hardware and System Specifications  
-**Version:** 0.1
+**Version:** 1.0
 **Project:** X8 — Custom 8-Bit Home Computer  
 **Status:** Active — Under Continuous Development  
 **Last Updated:** 26 December 2026

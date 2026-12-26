@@ -2,7 +2,7 @@
 
 ## Project Milestones, Development Phases and Future Expansion
 
-**Document Version:** 0.1 
+**Document Version:** 1.0 
 **Project:** X8 — Custom 8-Bit Home Computer  
 **Document Status:** Active — Under Continuous Development  
 **Last Updated:** 26 December 2026
@@ -491,7 +491,7 @@ This roadmap is a living development plan for X8.
 It will be updated as the project progresses. Planned milestones may be adjusted when engineering requirements become clearer.
 
 **Document:** X8 Development Roadmap  
-**Version:** 0.1  
+**Version:** 1.0 
 **Project:** X8 — Custom 8-Bit Home Computer  
 **Status:** Active — Under Continuous Development  
 **Last Updated:** 26 December 2026

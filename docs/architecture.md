@@ -4,7 +4,7 @@
 
 **Project:** X8
 **Document:** System Architecture and Technical Specification
-**Version:** 0.1
+**Version:** 1.0
 **Status:** Living Technical Document
 **Architecture Direction:** Custom 8-bit Von Neumann Computer
 **Development Platform:** Logisim Evolution 5.1.0
@@ -1496,7 +1496,7 @@ It must be updated whenever a meaningful architectural decision or verified impl
 ---
 
 **Document:** X8 System Architecture and Technical Specification  
-**Version:** 0.1  
+**Version:** 1.0  
 **Project:** X8 — Custom 8-Bit Home Computer  
 **Document Status:** Active — Under Continuous Development  
 **Last Updated:** 26 December 2026
