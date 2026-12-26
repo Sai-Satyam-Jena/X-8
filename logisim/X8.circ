@@ -764,6 +764,9 @@
       <circ-port dir="in" pin="460,450" x="50" y="90"/>
       <circ-port dir="out" pin="780,360" x="50" y="70"/>
     </appear>
+    <comp lib="0" loc="(350,280)" name="Constant">
+      <a name="width" val="8"/>
+    </comp>
     <comp lib="0" loc="(460,360)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="CLK"/>
@@ -786,6 +789,11 @@
     <comp lib="5" loc="(600,330)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
     </comp>
+    <comp loc="(590,260)" name="Adder8"/>
+    <wire from="(310,260)" to="(310,320)"/>
+    <wire from="(310,260)" to="(370,260)"/>
+    <wire from="(310,320)" to="(660,320)"/>
+    <wire from="(350,280)" to="(370,280)"/>
     <wire from="(460,360)" to="(570,360)"/>
     <wire from="(460,410)" to="(570,410)"/>
     <wire from="(460,450)" to="(580,450)"/>
@@ -795,7 +803,13 @@
     <wire from="(570,440)" to="(630,440)"/>
     <wire from="(580,380)" to="(580,450)"/>
     <wire from="(580,380)" to="(600,380)"/>
+    <wire from="(590,260)" to="(610,260)"/>
+    <wire from="(590,340)" to="(590,360)"/>
+    <wire from="(590,340)" to="(610,340)"/>
+    <wire from="(590,360)" to="(600,360)"/>
+    <wire from="(610,260)" to="(610,340)"/>
     <wire from="(630,420)" to="(630,440)"/>
+    <wire from="(660,320)" to="(660,360)"/>
     <wire from="(660,360)" to="(780,360)"/>
   </circuit>
 </project>
