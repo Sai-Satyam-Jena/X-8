@@ -1495,7 +1495,7 @@ It must be updated whenever a meaningful architectural decision or verified impl
 
 ---
 
-**Document:** X8 System Architecture  
+**Document:** X8 System Architecture and Technical Specification
 **Version:** 1.0  
 **Project:** X8 — Custom 8-Bit Home Computer  
 **Document Status:** Active — Under Continuous Development  
