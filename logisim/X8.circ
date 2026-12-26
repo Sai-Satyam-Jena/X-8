@@ -924,4 +924,10 @@
     <wire from="(570,440)" to="(570,520)"/>
     <wire from="(590,420)" to="(690,420)"/>
   </circuit>
+  <circuit name="InstructionDecoder">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="InstructionDecoder"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+  </circuit>
 </project>
