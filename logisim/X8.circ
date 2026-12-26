@@ -857,4 +857,71 @@
     <wire from="(570,430)" to="(580,430)"/>
     <wire from="(640,390)" to="(750,390)"/>
   </circuit>
+  <circuit name="DataBus">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="DataBus"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="70" stroke="#000000" width="220" x="50" y="50"/>
+      <circ-anchor facing="east" x="50" y="60"/>
+      <circ-port dir="in" pin="440,360" x="50" y="60"/>
+      <circ-port dir="in" pin="440,400" x="50" y="70"/>
+      <circ-port dir="in" pin="440,440" x="50" y="90"/>
+      <circ-port dir="in" pin="440,480" x="50" y="100"/>
+      <circ-port dir="in" pin="550,520" x="50" y="110"/>
+      <circ-port dir="out" pin="690,420" x="50" y="80"/>
+    </appear>
+    <comp lib="0" loc="(440,360)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="DATA0"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(440,400)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="DATA1"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(440,440)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="DATA2"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(440,480)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="DATA3"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(550,520)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="SEL"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(690,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="BUS_OUT"/>
+      <a name="type" val="output"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(590,420)" name="Multiplexer">
+      <a name="select" val="2"/>
+      <a name="width" val="8"/>
+    </comp>
+    <wire from="(440,360)" to="(530,360)"/>
+    <wire from="(440,400)" to="(520,400)"/>
+    <wire from="(440,440)" to="(530,440)"/>
+    <wire from="(440,480)" to="(540,480)"/>
+    <wire from="(520,400)" to="(520,410)"/>
+    <wire from="(520,410)" to="(550,410)"/>
+    <wire from="(530,360)" to="(530,400)"/>
+    <wire from="(530,400)" to="(550,400)"/>
+    <wire from="(530,420)" to="(530,440)"/>
+    <wire from="(530,420)" to="(550,420)"/>
+    <wire from="(540,430)" to="(540,480)"/>
+    <wire from="(540,430)" to="(550,430)"/>
+    <wire from="(550,520)" to="(570,520)"/>
+    <wire from="(570,440)" to="(570,520)"/>
+    <wire from="(590,420)" to="(690,420)"/>
+  </circuit>
 </project>
