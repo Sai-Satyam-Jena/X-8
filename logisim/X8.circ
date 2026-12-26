@@ -812,4 +812,49 @@
     <wire from="(660,320)" to="(660,360)"/>
     <wire from="(660,360)" to="(780,360)"/>
   </circuit>
+  <circuit name="InstructionRegister">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="InstructionRegister"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="50" stroke="#000000" width="220" x="50" y="50"/>
+      <circ-anchor facing="east" x="50" y="60"/>
+      <circ-port dir="in" pin="370,420" x="50" y="80"/>
+      <circ-port dir="in" pin="370,450" x="50" y="90"/>
+      <circ-port dir="in" pin="430,390" x="50" y="60"/>
+      <circ-port dir="out" pin="750,390" x="50" y="70"/>
+    </appear>
+    <comp lib="0" loc="(370,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="LOAD"/>
+    </comp>
+    <comp lib="0" loc="(370,450)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(430,390)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="DATA_IN"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(750,390)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="IR_OUT"/>
+      <a name="type" val="output"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="5" loc="(580,360)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(370,420)" to="(570,420)"/>
+    <wire from="(370,450)" to="(570,450)"/>
+    <wire from="(430,390)" to="(580,390)"/>
+    <wire from="(570,410)" to="(570,420)"/>
+    <wire from="(570,410)" to="(580,410)"/>
+    <wire from="(570,430)" to="(570,450)"/>
+    <wire from="(570,430)" to="(580,430)"/>
+    <wire from="(640,390)" to="(750,390)"/>
+  </circuit>
 </project>
